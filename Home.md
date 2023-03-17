@@ -1,3 +1,3 @@
 Welcome to the DCI_PLATFORM wiki!
 NEW PROJECT 
-> * npx create-next-app.
+> * npx create-react-app **name-app**
